@@ -1,0 +1,13 @@
+name = "wild-moonrose-commerce"
+main = "src/index.js"
+compatibility_date = "2025-01-24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wild-moonrose-commerce"
+database_id = "SET_AFTER_CREATING_D1_DATABASE"
+migrations_dir = "migrations"
+
+[vars]
+ALLOWED_ORIGIN = "https://rose7673.github.io"
+SQUARE_ENVIRONMENT = "production"
